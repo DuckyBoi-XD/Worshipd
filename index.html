@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#001327">
         <style>
         @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
         </style>
@@ -23,7 +26,7 @@
                     <a href="songlist.html" class="nav-button">SONG LIST</a>
                     <a href="info.html" class="nav-button">INFO</a>
                 </div>
-                <a href="https://github.com/DuckyBoi-XD/Worshipd" class="github-logo" target="_blank"><img src="assets/logos/github-logo.png" alt="github logo"></a>
+                <a href="https://github.com/DuckyBoi-XD/Worshipd" class="github-logo" target="_blank" rel="noopener"><img src="assets/logos/github-logo.png" alt="github logo"></a>
             </div>
         </nav>
         <div class="alignment">
@@ -46,8 +49,8 @@
                     </div>
                     <div class="game-info">
                         <p class="popout-info1">The song title is mentioned in the clip</p>
-                        <p class="popout-info2">The lyrics from the song is heard in the clip</p>
-                        <p class="popout-info3">The intrumental part of the song is played</p>
+                        <p class="popout-info2">The lyrics from the song are heard in the clip</p>
+                        <p class="popout-info3">The instrumental part of the song is played</p>
                     </div>
                 </div>
 
@@ -72,7 +75,7 @@
                 <div class="game-space Familiar hidden">
                     <div class="box">
                         <h2>Familiar</h2>
-                        <p class="small">The lyrics from the song is heard in the clip</p>
+                        <p class="small">The lyrics from the song are heard in the clip</p>
                         <p>Choose how many songs to guess</p>
                         <div class="startbutton two game-buttons">
                             <button class="game-button1" onclick="gamerun(2, 1)"> Singularity </button>
@@ -90,7 +93,7 @@
                 <div class="game-space Worshiper hidden">
                     <div class="box">
                         <h2>Worshiper</h2>
-                        <p class="small">The intrumental part of the song is played</p>
+                        <p class="small">The instrumental part of the song is played</p>
                         <p>Choose how many songs to guess</p>
                         <div class="startbutton three game-buttons">
                             <button class="game-button1" onclick="gamerun(3, 1)"> Singularity </button>
@@ -121,8 +124,8 @@
                     <div class="box fifth">Song 5</div>
                 </div>
                 <div class="soundControls">
-                    <button class="soundbutton" tabindex="-1" onclick="soundplay()"><span class="icon icon-pause"></span></button>
-                    <button class="soundrepeat" tabindex="-1" onclick="soundrepeat()"><span class="icon icon-repeat"></span></button>
+                    <button class="soundbutton" tabindex="-1" aria-label="Play or pause the clip" onclick="soundplay()"><span class="icon icon-pause" aria-hidden="true"></span></button>
+                    <button class="soundrepeat" tabindex="-1" aria-label="Replay the clip" onclick="soundrepeat()"><span class="icon icon-repeat" aria-hidden="true"></span></button>
                     <div class="gameControls">
                         <button class="submitButton" tabindex="-1" onclick="submitSong()">Submit</button>
                         <button class="skipButton" tabindex="-1" onclick="skipSong()">Skip</button>
@@ -1005,7 +1008,7 @@
                         </div>
                     </div>
                     <div class="endgame-controls">
-                        <button class="restart" onclick="gamerun(4)"><span class="icon icon-repeat"></span></button>
+                        <button class="restart" aria-label="Play again" onclick="gamerun(4)"><span class="icon icon-repeat" aria-hidden="true"></span></button>
                         <button class="menu" onclick="menubutton()">Menu</button>
                     </div>
                 </div>

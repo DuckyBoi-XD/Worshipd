@@ -1106,15 +1106,9 @@ button.game-button3:hover{
     gap: clamp(5px, 1cqw, 15px);
     justify-self: left;
 
-    opacity: 0;
-    transform: translateY(-75%);
-    animation: fade-in-up 50ms ease-out forwards;
-    
-    @for $i from 1 through 112{
-        &:nth-of-type(#{$i}) {
-            animation-delay: calc(sin(45deg) * #{$i}ms * 25)
-        }
-    }
+    opacity: 1;
+    transform: none;
+    animation: none;
 }
 
 .redirects{
@@ -1214,11 +1208,1022 @@ button.game-button3:hover{
     }
 }
 
-@media (max-width:1000px){
+/* ==========================================================================
+   Refined editorial pass
+   A quieter, more deliberate layer over the original layout: deeper surfaces,
+   a single gold accent, tighter type hierarchy, and real small-screen rules.
+   ========================================================================== */
+
+:root{
+    --ink: #001327;
+    --surface: rgba(5, 31, 58, .72);
+    --gold: #FFC300;
+    --gold-bright: #ffd75e;
+    --gold-soft: #ffe9a8;
+    --cream: #f3e7c8;
+    --cream-dim: #cfc1a0;
+    --line: rgba(255, 195, 0, .18);
+    --line-strong: rgba(255, 195, 0, .45);
+    --shadow: 0 20px 50px rgba(0, 0, 0, .35);
+}
+
+body{
+    background-color: var(--ink);
+    background-image:
+        radial-gradient(1100px 700px at 50% -12%, rgba(255, 195, 0, .10), transparent 62%),
+        radial-gradient(900px 700px at 100% 108%, rgba(0, 102, 204, .16), transparent 60%),
+        linear-gradient(180deg, #00162c 0%, #001327 48%, #000c1a 100%);
+    color: var(--cream);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Nav --------------------------------------------------------------------- */
+
+nav{
+    box-sizing: border-box;
+    top: 0;
+    width: 100%;
+    height: auto;
+    min-height: 68px;
+    padding: 12px clamp(20px, 6vw, 84px);
+    gap: 24px;
+
+    background: rgba(0, 16, 33, .82);
+    -webkit-backdrop-filter: blur(14px) saturate(1.15);
+    backdrop-filter: blur(14px) saturate(1.15);
+    border-bottom: 1px solid var(--line-strong);
+    border-radius: 0;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .22);
+}
+
+.left-wing{
+    gap: 12px;
+}
+
+.logo{
+    width: 40px;
+    height: 40px;
+    margin: 0;
+}
+
+.logo img{
+    height: 40px;
+}
+
+nav h2{
+    margin: 0;
+    color: var(--gold-bright);
+    font-size: clamp(20px, 2.4vw, 28px);
+    letter-spacing: .01em;
+}
+
+nav .buttons{
+    gap: clamp(14px, 2.4vw, 28px);
+    font-size: clamp(12px, 1.4vw, 15px);
+    letter-spacing: .12em;
+}
+
+a.nav-button,
+a.nav-button-base{
+    padding: 8px 0;
+    color: var(--cream);
+}
+
+a.nav-button-base{
+    color: var(--gold-bright);
+}
+
+a.nav-button::after,
+a.nav-button-base::after,
+button.nav-button-base::after{
+    bottom: 5px;
+    height: 1px;
+    background: var(--gold-bright);
+}
+
+a.nav-button-base::after,
+button.nav-button-base::after{
+    width: 100%;
+}
+
+a.nav-button:hover,
+a.nav-button-base:hover,
+button.nav-button-base:hover{
+    color: var(--gold-bright);
+}
+
+a.github-logo{
+    width: 38px;
+    height: 38px;
+    margin: 0;
+    border-color: var(--line-strong);
+    border-radius: 10px;
+}
+
+.github-logo img{
+    height: 22px;
+}
+
+a.github-logo:hover{
+    background-color: rgba(255, 195, 0, .10);
+}
+
+/* Hero -------------------------------------------------------------------- */
+
+.main-title-box{
+    margin-top: clamp(56px, 14vh, 150px);
+    padding: 0 20px;
+}
+
+.main-title .box{
+    width: min(660px, 100%);
+}
+
+.main-title .box h2{
+    margin: 0 0 6px;
+    color: var(--gold-bright);
+    background: linear-gradient(180deg, #fff2c2 0%, #ffd75e 42%, #f0ac00 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: clamp(54px, 9vw, 120px);
+    line-height: .95;
+    letter-spacing: -.02em;
+    filter: drop-shadow(0 12px 32px rgba(255, 195, 0, .16));
+}
+
+.main-title .box p{
+    max-width: 30ch;
+    margin: 14px auto 0;
+    color: var(--cream);
+    font-size: clamp(17px, 2vw, 26px);
+    line-height: 1.45;
+}
+
+.main-title .box p::after{
+    content: "";
+    display: block;
+    width: 64px;
+    height: 1px;
+    margin: 26px auto 0;
+    background: linear-gradient(90deg, transparent, var(--line-strong), transparent);
+}
+
+/* Difficulty / count buttons ---------------------------------------------- */
+
+.game-buttons{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 0;
+}
+
+.game-buttons button{
+    padding: 13px 24px 11px;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    color: var(--gold-soft);
+    background: linear-gradient(180deg, rgba(255, 195, 0, .10), rgba(255, 195, 0, .03));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07), 0 6px 18px rgba(0, 0, 0, .18);
+    font-size: clamp(14px, 1.3vw, 17px);
+    font-weight: 700;
+    letter-spacing: .10em;
+    transition: transform .25s ease, background-color .25s ease, border-color .25s ease,
+                color .25s ease, box-shadow .25s ease, border-radius .25s ease;
+}
+
+button.game-button1:hover,
+button.game-button2:hover,
+button.game-button3:hover,
+.startbutton button:hover,
+.game-buttons button:hover{
+    border: 1px solid var(--gold-bright);
+    border-radius: 999px;
+    color: #1a1200;
+    background: linear-gradient(180deg, #ffe08a, #f2b400);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(255, 195, 0, .22);
+}
+
+/* The count buttons sit in a .startbutton wrapper with its own hover colour,
+   so keep their gold-on-dark hover consistent with the difficulty buttons. */
+.startbutton.one button:hover,
+.startbutton.two button:hover,
+.startbutton.three button:hover{
+    color: #1a1200;
+    transform: translateY(-2px);
+}
+
+.main-title .game-info{
+    width: min(640px, 100%);
+}
+
+.game-space .game-info{
+    width: 100%;
+}
+
+.game-info p{
+    margin-top: 16px;
+    font-size: clamp(14px, 1.5vw, 17px);
+    line-height: 1.4;
+}
+
+/* Difficulty screens ------------------------------------------------------ */
+
+.game-space{
+    inset: 0;
+    padding: 0 20px;
+}
+
+/* Hidden screens are transparent and off the pointer, but their slide offset
+   must not enlarge the page and create phantom scrolling. */
+.game-space.hidden{
+    transform: translateY(0);
+}
+
+.game-space .box{
+    width: min(560px, 100%);
+    padding: clamp(24px, 3vw, 40px) clamp(18px, 3vw, 36px);
+}
+
+.game-space .box h2{
+    margin: 0 0 4px;
+    color: var(--gold-bright);
+    background: linear-gradient(180deg, #fff2c2 0%, #ffd75e 45%, #f0ac00 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: clamp(48px, 8vw, 104px);
+    line-height: .95;
+    letter-spacing: -.02em;
+    filter: drop-shadow(0 10px 28px rgba(255, 195, 0, .14));
+}
+
+.game-space .box .small{
+    margin: 6px 0 4px;
+    color: var(--gold-soft);
+    font-size: clamp(14px, 1.6vw, 19px);
+    line-height: 1.5;
+}
+
+.game-space .box > p{
+    margin: 4px 0 8px;
+    color: var(--cream);
+    font-size: clamp(15px, 1.7vw, 22px);
+    line-height: 1.5;
+}
+
+.game-space .game-buttons{
+    margin-top: 18px;
+}
+
+/* Running game ------------------------------------------------------------ */
+
+.running-game{
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    margin: 0;
+    padding: clamp(90px, 12vh, 130px) 20px 40px;
+    box-sizing: border-box;
+    justify-content: flex-start;
+    gap: clamp(12px, 1.8vh, 20px);
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.difficultytitle{
+    margin: 0;
+    font-size: clamp(36px, 5vw, 68px);
+    line-height: 1;
+    text-align: center;
+}
+
+.running-game .gameProgress{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.gameProgress .box{
+    margin: 0;
+    padding: 5px 10px;
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    color: var(--cream);
+    background: rgba(255, 255, 255, .02);
+    font-size: 15px;
+}
+
+.running-game .gameStrike{
+    gap: 8px;
+    margin: 0;
+}
+
+.gameStrike .strike{
+    margin: 0;
+    padding: 2px 20px;
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    color: var(--cream);
+    font-size: 15px;
+}
+
+.running-game .soundControls{
+    align-items: stretch;
+    justify-content: center;
+    gap: 12px;
+}
+
+.running-game .soundControls .soundbutton,
+.running-game .soundControls .soundrepeat{
+    width: 84px;
+    height: auto;
+    min-height: 64px;
+    border: 1px solid var(--line-strong);
+    border-radius: 14px;
+    background: linear-gradient(180deg, rgba(255, 195, 0, .08), rgba(255, 195, 0, .02));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .05);
+}
+
+.running-game .soundControls .soundbutton:hover,
+.running-game .soundControls .soundrepeat:hover{
+    border-color: var(--gold-bright);
+    background: rgba(255, 195, 0, .14);
+}
+
+.running-game .soundControls .gameControls{
+    gap: 6px;
+}
+
+.running-game .soundControls .gameControls button{
+    min-width: 74px;
+    min-height: 28px;
+    padding: 6px 12px 5px;
+    border: 1px solid var(--line-strong);
+    border-radius: 9px;
+    color: var(--cream);
+    background: rgba(255, 255, 255, .03);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    transition: background-color .2s ease, border-color .2s ease, color .2s ease;
+}
+
+.running-game .soundControls .gameControls .submitButton:hover,
+.running-game .soundControls .gameControls .skipButton:hover{
+    border-color: var(--gold-bright);
+    color: var(--gold-soft);
+    background: rgba(255, 195, 0, .16);
+}
+
+.progress-bar{
+    width: min(460px, 100%);
+    height: 10px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .06);
+    overflow: hidden;
+}
+
+.progression{
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #f2b400, #ffe27a);
+}
+
+.running-game .gamespace{
+    width: min(460px, 100%);
+    gap: 0;
+}
+
+.running-game .soundsearch{
+    position: relative;
+    width: 100%;
+}
+
+.running-game .controls{
+    width: 100%;
+    gap: 0;
+}
+
+.running-game .search-bar{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 11px 12px 11px 38px;
+    border: 1px solid var(--line-strong);
+    border-radius: 12px;
+    color: var(--cream);
+    background-color: rgba(0, 10, 22, .70);
+    background-size: 18px 18px;
+    background-position-x: 12px;
+    font-size: 16px;
+}
+
+.running-game .search-bar::placeholder{
+    color: #8fa3ba;
+}
+
+.running-game .search-bar:focus{
+    border-color: var(--gold-bright);
+    border-radius: 12px 12px 0 0;
+}
+
+.running-game .search-bar:focus ~ .dropdownmenu,
+.soundsearch:focus-within .dropdownmenu{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: calc(100% - 1px);
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-height: min(320px, 42vh);
+    border: 1px solid var(--gold-bright);
+    border-top: none;
+    border-radius: 0 0 12px 12px;
+    background: #041b33;
+    box-shadow: 0 24px 50px rgba(0, 0, 0, .50);
+    overflow-y: auto;
+    z-index: 30;
+}
+
+.dropdownmenu button{
+    gap: 10px;
+    min-height: 48px;
+    padding: 9px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, .05);
+    border-radius: 0;
+}
+
+.dropdownmenu button:hover{
+    border: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, .05);
+    background: rgba(255, 195, 0, .08);
+}
+
+.dropdownmenu button:focus{
+    border: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, .05);
+    outline: none;
+    background: rgba(255, 195, 0, .12);
+}
+
+.dropdownmenu .words{
+    line-height: 1.15;
+}
+
+.dropdownmenu .words .title{
+    padding: 0 0 2px;
+    font-size: 15px;
+}
+
+.dropdownmenu .words .artist{
+    padding: 0;
+    color: #a9bdd4;
+    font-size: 11px;
+    letter-spacing: .02em;
+}
+
+/* End screen -------------------------------------------------------------- */
+
+.endspace-boxing{
+    width: 100%;
+    min-height: calc(100dvh - 68px);
+    padding: clamp(96px, 12vh, 130px) 20px 60px;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+}
+
+.endSpace{
+    width: min(560px, 100%);
+    margin: 0;
+    padding: clamp(22px, 3vw, 32px);
+    box-sizing: border-box;
+    gap: 22px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: linear-gradient(180deg, rgba(6, 34, 63, .78), rgba(3, 22, 42, .78));
+    box-shadow: var(--shadow);
+    overflow: visible;
+}
+
+.endSpace .title{
+    color: var(--gold-bright);
+    background: linear-gradient(180deg, #fff2c2 0%, #ffd75e 45%, #f0ac00 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: clamp(32px, 4.5vw, 52px);
+    line-height: 1;
+    text-align: center;
+}
+
+.endgame-songtitles{
+    width: 100%;
+    align-items: stretch;
+    gap: 10px;
+}
+
+.endgame-songtitles .song{
+    align-items: center;
+    gap: 14px;
+    padding: 8px 10px;
+    border: 1px solid rgba(255, 255, 255, .06);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, .02);
+}
+
+.endgame-songtitles .songname{
+    color: var(--cream);
+    font-size: clamp(16px, 2vw, 20px);
+    line-height: 1.25;
+}
+
+.endgame-songtitles .songartist{
+    color: #bfae86;
+    font-size: clamp(12px, 1.4vw, 14px);
+    line-height: 1.3;
+}
+
+.endgame-songtitles .songimage{
+    width: 54px;
+    height: 54px;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.endgame-controls{
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.endgame-controls button{
+    min-height: 44px;
+    padding: 9px 18px;
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    color: var(--cream);
+    background: rgba(255, 255, 255, .03);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.endgame-controls button:hover{
+    border-color: var(--gold-bright);
+    color: var(--gold-soft);
+    background: rgba(255, 195, 0, .16);
+}
+
+.endgame-controls .restart{
+    padding: 8px 12px;
+}
+
+/* Song list --------------------------------------------------------------- */
+
+.song-information{
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: clamp(36px, 6vw, 64px) clamp(16px, 4vw, 32px) 80px;
+    box-sizing: border-box;
+}
+
+.song-information h2{
+    margin: 0 0 8px;
+    color: var(--gold-bright);
+    background: linear-gradient(180deg, #fff2c2 0%, #ffd75e 45%, #f0ac00 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: clamp(40px, 6vw, 68px);
+    line-height: 1;
+    text-align: center;
+    filter: drop-shadow(0 10px 26px rgba(255, 195, 0, .14));
+}
+
+.song-information ul{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    margin: 28px 0 0;
+    padding: 0;
+    gap: 12px;
+}
+
+.song-information ul li{
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+    justify-self: stretch;
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    color: var(--cream);
+    background: linear-gradient(180deg, rgba(255, 255, 255, .035), rgba(255, 255, 255, .012));
+    font-size: clamp(13px, 1.15vw, 16px);
+    font-weight: 400;
+    line-height: 1.35;
+    text-align: left;
+    white-space: normal;
+    opacity: 1;
+    transform: none;
+    animation: none;
+    transition: border-color .25s ease, background-color .25s ease, transform .25s ease, box-shadow .25s ease;
+}
+
+.song-information ul li:hover{
+    border-color: rgba(255, 195, 0, .38);
+    background: linear-gradient(180deg, rgba(255, 195, 0, .07), rgba(255, 255, 255, .02));
+    transform: translateY(-1px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, .20);
+}
+
+.song-information ul li > div:first-child{
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 10px;
+    background-size: cover;
+    flex-shrink: 0;
+}
+
+.song-information .redirects{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.song-information .Youtube-logo{
+    width: 40px;
+    height: 30px;
+    border-radius: 6px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.song-information .Spotify-logo{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Info page --------------------------------------------------------------- */
+
+.info-box{
+    width: 100%;
+    max-width: 860px;
+    height: auto;
+    margin: 0 auto;
+    padding: clamp(32px, 5vw, 56px) clamp(16px, 4vw, 24px) 90px;
+    box-sizing: border-box;
+    align-items: stretch;
+    gap: 30px;
+    pointer-events: auto;
+}
+
+.info-box > div{
+    width: 100%;
+}
+
+.info-box div h1{
+    margin: 0 0 10px 2px;
+    color: var(--gold-bright);
+    font-size: clamp(22px, 3vw, 30px);
+    line-height: 1.2;
+}
+
+.info-box div p{
+    margin: 0;
+    color: #e9ddc0;
+    font-size: clamp(15px, 1.6vw, 17px);
+    line-height: 1.75;
+}
+
+.info-box div .text-box{
+    width: 100%;
+    padding: clamp(16px, 2.4vw, 24px);
+    box-sizing: border-box;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: linear-gradient(180deg, rgba(6, 34, 63, .80), rgba(3, 22, 42, .80));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .04), 0 10px 30px rgba(0, 0, 0, .18);
+}
+
+/* Shared focus + motion --------------------------------------------------- */
+
+a:focus-visible,
+button:focus-visible{
+    outline: 2px solid var(--gold-bright);
+    outline-offset: 3px;
+}
+
+.running-game .search-bar:focus-visible{
+    outline: none;
+}
+
+@media (prefers-reduced-motion: reduce){
+    *,
+    *::before,
+    *::after{
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .001ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Small screens ----------------------------------------------------------- */
+
+@media (max-width: 900px){
     .song-information ul{
         grid-template-columns: 1fr;
     }
+}
+
+@media (max-width: 720px){
+    nav{
+        min-height: 56px;
+        padding: 10px 16px;
+        gap: 12px;
+    }
+
+    .left-wing{
+        gap: 9px;
+    }
+
+    .logo,
+    .logo img{
+        width: 34px;
+        height: 34px;
+    }
+
+    nav h2{
+        font-size: 19px;
+    }
+
+    nav .buttons{
+        gap: 12px;
+        font-size: 12px;
+        letter-spacing: .09em;
+    }
+
+    a.nav-button,
+    a.nav-button-base{
+        padding: 11px 0;
+    }
+
+    a.nav-button::after,
+    a.nav-button-base::after,
+    button.nav-button-base::after{
+        bottom: 8px;
+    }
+
+    .right-wing{
+        gap: 10px;
+        margin-right: 0;
+    }
+
+    a.github-logo{
+        width: 30px;
+        height: 30px;
+        border-radius: 8px;
+    }
+
+    .github-logo img{
+        height: 17px;
+    }
+
+    .main-title-box{
+        margin-top: clamp(44px, 10vh, 90px);
+        padding: 0 18px;
+    }
+
+    .main-title .box{
+        width: 100%;
+    }
+
+    .main-title .box h2{
+        font-size: clamp(52px, 16vw, 84px);
+    }
+
+    .main-title .box p{
+        max-width: 32ch;
+        margin-top: 12px;
+        font-size: clamp(16px, 4.2vw, 19px);
+    }
+
+    .main-title .box p::after{
+        margin-top: 20px;
+    }
+
+    .game-buttons{
+        gap: 8px;
+    }
+
+    .game-buttons button{
+        padding: 11px 16px 9px;
+        font-size: 13px;
+        letter-spacing: .07em;
+    }
+
+    .main-title .game-info{
+        width: 100%;
+    }
+
+    .game-info p{
+        margin-top: 14px;
+        font-size: 14px;
+    }
+
+    .game-space{
+        padding: 0 16px;
+    }
+
+    .game-space .box{
+        width: 100%;
+        padding: 16px 0 8px;
+    }
+
+    .game-space .box h2{
+        font-size: clamp(46px, 14vw, 72px);
+        line-height: 1;
+    }
+
+    .game-space .box .small{
+        font-size: 15px;
+        line-height: 1.45;
+    }
+
+    .game-space .box > p{
+        font-size: 16px;
+        line-height: 1.45;
+    }
+
+    .game-space .game-buttons{
+        margin-top: 14px;
+    }
+
+    .running-game{
+        padding: 84px 16px 32px;
+        gap: 12px;
+    }
+
+    .difficultytitle{
+        font-size: clamp(32px, 9vw, 48px);
+    }
+
+    .running-game .soundControls{
+        gap: 8px;
+    }
+
+    .running-game .soundControls .soundbutton,
+    .running-game .soundControls .soundrepeat{
+        width: 72px;
+        min-height: 64px;
+    }
+
+    .icon{
+        width: 27px;
+        height: 27px;
+    }
+
+    .running-game .soundControls .gameControls button{
+        min-height: 42px;
+        font-size: 14px;
+    }
+
+    .progress-bar{
+        height: 9px;
+    }
+
+    .running-game .search-bar{
+        padding: 10px 10px 10px 36px;
+        background-position-x: 11px;
+    }
+
+    .endspace-boxing{
+        min-height: calc(100dvh - 56px);
+        padding: 88px 16px 40px;
+    }
+
+    .endSpace{
+        padding: 20px 16px;
+        gap: 16px;
+    }
+
+    .endgame-songtitles .song{
+        gap: 10px;
+        padding: 7px 8px;
+    }
+
+    .endgame-songtitles .songimage{
+        width: 48px;
+        height: 48px;
+    }
+
+    .song-information{
+        padding: 36px 14px 64px;
+    }
+
+    .song-information h2{
+        font-size: clamp(38px, 11vw, 56px);
+    }
+
+    .song-information ul{
+        margin-top: 20px;
+        gap: 8px;
+    }
+
     .song-information ul li{
-        font-size: clamp(15px, 3vw, 35px);
+        gap: 9px;
+        padding: 9px 10px;
+        font-size: 14px;
+    }
+
+    .song-information ul li > div:first-child{
+        width: 34px;
+        height: 34px;
+        border-radius: 9px;
+    }
+
+    .song-information .redirects{
+        gap: 4px;
+    }
+
+    .song-information .Youtube-logo{
+        width: 36px;
+        height: 26px;
+    }
+
+    .song-information .Spotify-logo{
+        width: 28px;
+        height: 28px;
+    }
+
+    .info-box{
+        padding: 32px 16px 64px;
+        gap: 24px;
+    }
+
+    .info-box div .text-box{
+        padding: 16px;
+    }
+
+    .info-box div p{
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}
+
+@media (max-width: 400px){
+    nav{
+        padding: 10px 12px;
+        gap: 8px;
+    }
+
+    .left-wing{
+        gap: 7px;
+    }
+
+    nav h2{
+        font-size: 16px;
+    }
+
+    .right-wing{
+        gap: 0;
+    }
+
+    nav .buttons{
+        gap: 10px;
+        font-size: 11.5px;
+    }
+
+    a.github-logo{
+        display: none;
+    }
+}
+
+@media (max-width: 350px){
+    nav h2{
+        display: none;
+    }
+
+    .left-wing{
+        gap: 0;
     }
 }

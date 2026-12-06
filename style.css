@@ -646,15 +646,15 @@ a.github-logo:hover{
 }
 
 .icon-play{
-    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjRkZDMzAwIj48cGF0aCBkPSJNOCA1djE0bDExLTd6Ii8+PC9zdmc+");
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjZWZjOTdlIj48cGF0aCBkPSJNOCA1djE0bDExLTd6Ii8+PC9zdmc+");
 }
 
 .icon-pause{
-    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjRkZDMzAwIj48cGF0aCBkPSJNNiA1aDR2MTRINnpNMTQgNWg0djE0aC00eiIvPjwvc3ZnPg==");
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjZWZjOTdlIj48cGF0aCBkPSJNNiA1aDR2MTRINnpNMTQgNWg0djE0aC00eiIvPjwvc3ZnPg==");
 }
 
 .icon-repeat{
-    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjRkZDMzAwIj48cGF0aCBkPSJNMTcuNjUgNi4zNUE3Ljk1OCA3Ljk1OCAwIDAgMCAxMiA0Yy00LjQyIDAtOCAzLjU4LTggOHMzLjU4IDggOCA4YzMuNzMgMCA2Ljg0LTIuNTUgNy43My02aC0yLjA4QTUuOTkgNS45OSAwIDAgMSAxMiAxOGMtMy4zMSAwLTYtMi42OS02LTZzMi42OS02IDYtNmMxLjY2IDAgMy4xNC42OSA0LjIyIDEuNzhMMTMgMTFoN1Y0bC0yLjM1IDIuMzV6Ii8+PC9zdmc+");
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjZWZjOTdlIj48cGF0aCBkPSJNMTcuNjUgNi4zNUE3Ljk1OCA3Ljk1OCAwIDAgMCAxMiA0Yy00LjQyIDAtOCAzLjU4LTggOHMzLjU4IDggOCA4YzMuNzMgMCA2Ljg0LTIuNTUgNy43My02aC0yLjA4QTUuOTkgNS45OSAwIDAgMSAxMiAxOGMtMy4zMSAwLTYtMi42OS02LTZzMi42OS02IDYtNmMxLjY2IDAgMy4xNC42OSA0LjIyIDEuNzhMMTMgMTFoN1Y0bC0yLjM1IDIuMzV6Ii8+PC9zdmc+");
 }
 
 .running-game .soundControls .soundbutton{
@@ -1208,33 +1208,57 @@ button.game-button3:hover{
     }
 }
 
+
 /* ==========================================================================
-   Refined editorial pass
-   A quieter, more deliberate layer over the original layout: deeper surfaces,
-   a single gold accent, tighter type hierarchy, and real small-screen rules.
+   Calm navy theme
+   A single navy surface, cream type, and warm gold used only for interaction.
+   Headings are solid cream — no gradient fills, glows, or drop shadows.
    ========================================================================== */
 
 :root{
-    --ink: #001327;
-    --surface: rgba(5, 31, 58, .72);
-    --gold: #FFC300;
-    --gold-bright: #ffd75e;
-    --gold-soft: #ffe9a8;
-    --cream: #f3e7c8;
-    --cream-dim: #cfc1a0;
-    --line: rgba(255, 195, 0, .18);
-    --line-strong: rgba(255, 195, 0, .45);
-    --shadow: 0 20px 50px rgba(0, 0, 0, .35);
+    --bg: #0b1522;
+    --bg-deep: #070f19;
+    --surface: #101f32;
+    --surface-2: #142639;
+    --cream: #ece6d8;
+    --cream-dim: #a7b3c1;
+    --muted: #7f8ea1;
+    --gold: #d8ab5a;
+    --gold-bright: #efc97e;
+    --gold-soft: rgba(239, 201, 126, .14);
+    --line: rgba(236, 230, 216, .11);
+    --line-strong: rgba(236, 230, 216, .22);
+    --accent-line: rgba(239, 201, 126, .55);
+    --shadow: 0 20px 46px rgba(0, 0, 0, .34);
+    --nav-h: 64px;
+    --radius: 14px;
 }
 
 body{
-    background-color: var(--ink);
+    background-color: var(--bg);
     background-image:
-        radial-gradient(1100px 700px at 50% -12%, rgba(255, 195, 0, .10), transparent 62%),
-        radial-gradient(900px 700px at 100% 108%, rgba(0, 102, 204, .16), transparent 60%),
-        linear-gradient(180deg, #00162c 0%, #001327 48%, #000c1a 100%);
+        radial-gradient(900px 620px at 50% -16%, rgba(216, 171, 90, .06), transparent 60%),
+        linear-gradient(180deg, #0c1826 0%, #0a1420 55%, #070f19 100%);
     color: var(--cream);
     -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+/* DM Serif Display only ships at 400. Asking for 800 makes the browser
+   fake-bold it, which is what made the big headings look heavy and uneven. */
+.main-title .box h2,
+.game-space .box h2,
+.difficultytitle,
+.endSpace .title,
+.song-information h2,
+.info-box div h1{
+    font-weight: 400;
+}
+
+.main-title .box p,
+.game-space .box .small,
+.game-space .box > p{
+    font-weight: 400;
 }
 
 /* Nav --------------------------------------------------------------------- */
@@ -1244,52 +1268,63 @@ nav{
     top: 0;
     width: 100%;
     height: auto;
-    min-height: 68px;
-    padding: 12px clamp(20px, 6vw, 84px);
+    min-height: var(--nav-h);
+    padding: 10px clamp(20px, 6vw, 84px);
     gap: 24px;
 
-    background: rgba(0, 16, 33, .82);
-    -webkit-backdrop-filter: blur(14px) saturate(1.15);
-    backdrop-filter: blur(14px) saturate(1.15);
-    border-bottom: 1px solid var(--line-strong);
+    background: rgba(8, 18, 30, .82);
+    -webkit-backdrop-filter: blur(14px) saturate(1.1);
+    backdrop-filter: blur(14px) saturate(1.1);
+    border-bottom: 1px solid var(--line);
     border-radius: 0;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, .22);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, .20);
 }
 
 .left-wing{
-    gap: 12px;
+    gap: 11px;
 }
 
 .logo{
-    width: 40px;
-    height: 40px;
+    width: 34px;
+    height: 34px;
     margin: 0;
 }
 
 .logo img{
-    height: 40px;
+    height: 34px;
 }
 
 nav h2{
     margin: 0;
-    color: var(--gold-bright);
-    font-size: clamp(20px, 2.4vw, 28px);
+    color: var(--cream);
+    font-size: clamp(19px, 2.2vw, 24px);
+    font-weight: 400;
     letter-spacing: .01em;
 }
 
 nav .buttons{
     gap: clamp(14px, 2.4vw, 28px);
-    font-size: clamp(12px, 1.4vw, 15px);
-    letter-spacing: .12em;
+    font-size: clamp(12px, 1.3vw, 14px);
+    letter-spacing: .13em;
 }
 
 a.nav-button,
 a.nav-button-base{
     padding: 8px 0;
-    color: var(--cream);
+    color: var(--cream-dim);
 }
 
 a.nav-button-base{
+    color: var(--gold-bright);
+}
+
+a.nav-button:hover,
+a.nav-button-base:hover,
+button.nav-button-base:hover{
+    color: var(--cream);
+}
+
+a.nav-button-base:hover{
     color: var(--gold-bright);
 }
 
@@ -1298,98 +1333,98 @@ a.nav-button-base::after,
 button.nav-button-base::after{
     bottom: 5px;
     height: 1px;
-    background: var(--gold-bright);
+    background: var(--gold);
 }
 
 a.nav-button-base::after,
-button.nav-button-base::after{
+button.nav-button-base::after,
+a.nav-button-base:hover::after,
+button.nav-button-base:hover::after{
     width: 100%;
 }
 
-a.nav-button:hover,
-a.nav-button-base:hover,
-button.nav-button-base:hover{
-    color: var(--gold-bright);
-}
-
 a.github-logo{
-    width: 38px;
-    height: 38px;
+    width: 34px;
+    height: 34px;
     margin: 0;
-    border-color: var(--line-strong);
-    border-radius: 10px;
+    border-color: var(--line);
+    border-radius: 9px;
 }
 
 .github-logo img{
-    height: 22px;
+    height: 19px;
 }
 
 a.github-logo:hover{
-    background-color: rgba(255, 195, 0, .10);
+    border-color: var(--line-strong);
+    background-color: rgba(239, 201, 126, .08);
 }
 
-/* Hero -------------------------------------------------------------------- */
+/* Home / mode layout ------------------------------------------------------ */
+
+.alignment{
+    min-height: calc(100vh - var(--nav-h));
+    min-height: calc(100dvh - var(--nav-h));
+}
 
 .main-title-box{
-    margin-top: clamp(56px, 14vh, 150px);
-    padding: 0 20px;
+    display: flex;
+    flex: 1;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: clamp(40px, 7vh, 84px) 20px clamp(52px, 9vh, 104px);
+    box-sizing: border-box;
 }
 
 .main-title .box{
-    width: min(660px, 100%);
+    width: min(600px, 100%);
 }
 
 .main-title .box h2{
-    margin: 0 0 6px;
-    color: var(--gold-bright);
-    background: linear-gradient(180deg, #fff2c2 0%, #ffd75e 42%, #f0ac00 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    font-size: clamp(54px, 9vw, 120px);
-    line-height: .95;
-    letter-spacing: -.02em;
-    filter: drop-shadow(0 12px 32px rgba(255, 195, 0, .16));
+    margin: 0 0 14px;
+    color: var(--cream);
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
+    font-size: clamp(46px, 6.6vw, 86px);
+    line-height: 1;
+    letter-spacing: -.018em;
+    filter: none;
 }
 
 .main-title .box p{
-    max-width: 30ch;
-    margin: 14px auto 0;
-    color: var(--cream);
-    font-size: clamp(17px, 2vw, 26px);
-    line-height: 1.45;
+    max-width: 34ch;
+    margin: 0 auto;
+    color: var(--cream-dim);
+    font-size: clamp(16px, 1.8vw, 20px);
+    font-weight: 400;
+    line-height: 1.55;
 }
 
-.main-title .box p::after{
-    content: "";
-    display: block;
-    width: 64px;
-    height: 1px;
-    margin: 26px auto 0;
-    background: linear-gradient(90deg, transparent, var(--line-strong), transparent);
-}
-
-/* Difficulty / count buttons ---------------------------------------------- */
+/* Buttons ----------------------------------------------------------------- */
 
 .game-buttons{
     flex-wrap: wrap;
     justify-content: center;
-    gap: 12px;
-    margin-top: 0;
+    gap: 10px;
+    margin-top: clamp(24px, 3.6vh, 34px);
 }
 
 .game-buttons button{
-    padding: 13px 24px 11px;
+    padding: 12px 22px;
     border: 1px solid var(--line-strong);
     border-radius: 999px;
-    color: var(--gold-soft);
-    background: linear-gradient(180deg, rgba(255, 195, 0, .10), rgba(255, 195, 0, .03));
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07), 0 6px 18px rgba(0, 0, 0, .18);
-    font-size: clamp(14px, 1.3vw, 17px);
-    font-weight: 700;
-    letter-spacing: .10em;
-    transition: transform .25s ease, background-color .25s ease, border-color .25s ease,
-                color .25s ease, box-shadow .25s ease, border-radius .25s ease;
+    color: var(--cream);
+    background: transparent;
+    box-shadow: none;
+    font-size: clamp(13px, 1.1vw, 15px);
+    font-weight: 600;
+    letter-spacing: .12em;
+    transition: border-color .22s ease, color .22s ease, background-color .22s ease,
+                transform .22s ease;
 }
 
 button.game-button1:hover,
@@ -1397,34 +1432,34 @@ button.game-button2:hover,
 button.game-button3:hover,
 .startbutton button:hover,
 .game-buttons button:hover{
-    border: 1px solid var(--gold-bright);
+    border: 1px solid var(--accent-line);
     border-radius: 999px;
-    color: #1a1200;
-    background: linear-gradient(180deg, #ffe08a, #f2b400);
-    transform: translateY(-2px);
-    box-shadow: 0 10px 28px rgba(255, 195, 0, .22);
+    color: var(--gold-bright);
+    background: var(--gold-soft);
+    transform: translateY(-1px);
+    box-shadow: none;
 }
 
-/* The count buttons sit in a .startbutton wrapper with its own hover colour,
-   so keep their gold-on-dark hover consistent with the difficulty buttons. */
+/* The count buttons live in .startbutton.one/two/three wrappers whose original
+   hover rules are more specific, so match them here to keep the gold hover. */
 .startbutton.one button:hover,
 .startbutton.two button:hover,
 .startbutton.three button:hover{
-    color: #1a1200;
-    transform: translateY(-2px);
+    color: var(--gold-bright);
+    transform: translateY(-1px);
 }
+
+/* Tooltip captions under the difficulty buttons --------------------------- */
 
 .main-title .game-info{
-    width: min(640px, 100%);
-}
-
-.game-space .game-info{
-    width: 100%;
+    width: min(600px, 100%);
 }
 
 .game-info p{
     margin-top: 16px;
-    font-size: clamp(14px, 1.5vw, 17px);
+    color: var(--muted);
+    font-size: clamp(13px, 1.4vw, 15px);
+    font-weight: 400;
     line-height: 1.4;
 }
 
@@ -1433,6 +1468,7 @@ button.game-button3:hover,
 .game-space{
     inset: 0;
     padding: 0 20px;
+    box-sizing: border-box;
 }
 
 /* Hidden screens are transparent and off the pointer, but their slide offset
@@ -1442,62 +1478,71 @@ button.game-button3:hover,
 }
 
 .game-space .box{
-    width: min(560px, 100%);
-    padding: clamp(24px, 3vw, 40px) clamp(18px, 3vw, 36px);
+    width: min(540px, 100%);
+    padding: 0;
 }
 
 .game-space .box h2{
-    margin: 0 0 4px;
-    color: var(--gold-bright);
-    background: linear-gradient(180deg, #fff2c2 0%, #ffd75e 45%, #f0ac00 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    font-size: clamp(48px, 8vw, 104px);
-    line-height: .95;
-    letter-spacing: -.02em;
-    filter: drop-shadow(0 10px 28px rgba(255, 195, 0, .14));
+    margin: 0 0 10px;
+    color: var(--cream);
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
+    font-size: clamp(40px, 5.4vw, 64px);
+    line-height: 1;
+    letter-spacing: -.015em;
+    filter: none;
 }
 
 .game-space .box .small{
-    margin: 6px 0 4px;
-    color: var(--gold-soft);
-    font-size: clamp(14px, 1.6vw, 19px);
+    margin: 0 0 6px;
+    color: var(--cream-dim);
+    font-size: clamp(14px, 1.5vw, 17px);
     line-height: 1.5;
 }
 
 .game-space .box > p{
-    margin: 4px 0 8px;
+    margin: 0;
     color: var(--cream);
-    font-size: clamp(15px, 1.7vw, 22px);
+    font-size: clamp(15px, 1.6vw, 19px);
     line-height: 1.5;
 }
 
 .game-space .game-buttons{
-    margin-top: 18px;
+    margin-top: clamp(22px, 3.6vh, 32px);
+}
+
+.game-space .game-info{
+    width: 100%;
 }
 
 /* Running game ------------------------------------------------------------ */
 
 .running-game{
+    box-sizing: border-box;
     position: fixed;
     inset: 0;
     width: 100%;
     height: 100vh;
     height: 100dvh;
     margin: 0;
-    padding: clamp(90px, 12vh, 130px) 20px 40px;
-    box-sizing: border-box;
-    justify-content: flex-start;
-    gap: clamp(12px, 1.8vh, 20px);
+    padding: calc(var(--nav-h) + clamp(16px, 4vh, 40px)) 20px clamp(24px, 5vh, 48px);
+
+    align-items: center;
+    justify-content: center;
+    justify-content: safe center;
+    gap: clamp(14px, 2.2vh, 22px);
     overflow-x: hidden;
     overflow-y: auto;
 }
 
 .difficultytitle{
     margin: 0;
-    font-size: clamp(36px, 5vw, 68px);
+    color: var(--cream);
+    font-size: clamp(30px, 4vw, 46px);
     line-height: 1;
+    letter-spacing: -.01em;
     text-align: center;
 }
 
@@ -1505,94 +1550,106 @@ button.game-button3:hover,
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 8px;
+    gap: 6px;
 }
 
 .gameProgress .box{
     margin: 0;
-    padding: 5px 10px;
+    padding: 4px 9px;
     border: 1px solid var(--line-strong);
-    border-radius: 8px;
+    border-radius: 7px;
     color: var(--cream);
-    background: rgba(255, 255, 255, .02);
-    font-size: 15px;
+    background: transparent;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
 }
 
 .running-game .gameStrike{
-    gap: 8px;
+    gap: 6px;
     margin: 0;
 }
 
 .gameStrike .strike{
     margin: 0;
-    padding: 2px 20px;
+    padding: 2px 14px;
     border: 1px solid var(--line-strong);
-    border-radius: 8px;
-    color: var(--cream);
-    font-size: 15px;
+    border-radius: 7px;
+    color: var(--cream-dim);
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
 }
 
+/* One clean transport row: play · repeat · submit · skip ------------------ */
+
 .running-game .soundControls{
+    width: min(460px, 100%);
     align-items: stretch;
     justify-content: center;
-    gap: 12px;
+    gap: 8px;
 }
 
 .running-game .soundControls .soundbutton,
 .running-game .soundControls .soundrepeat{
-    width: 84px;
+    width: 54px;
     height: auto;
-    min-height: 64px;
+    min-height: 54px;
     border: 1px solid var(--line-strong);
-    border-radius: 14px;
-    background: linear-gradient(180deg, rgba(255, 195, 0, .08), rgba(255, 195, 0, .02));
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .05);
+    border-radius: 12px;
+    background: transparent;
+    box-shadow: none;
+    transition: border-color .2s ease, background-color .2s ease;
 }
 
 .running-game .soundControls .soundbutton:hover,
 .running-game .soundControls .soundrepeat:hover{
-    border-color: var(--gold-bright);
-    background: rgba(255, 195, 0, .14);
+    border-color: var(--accent-line);
+    background: var(--gold-soft);
 }
 
 .running-game .soundControls .gameControls{
-    gap: 6px;
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    gap: 8px;
 }
 
 .running-game .soundControls .gameControls button{
-    min-width: 74px;
-    min-height: 28px;
-    padding: 6px 12px 5px;
+    flex: 1;
+    min-width: 0;
+    min-height: 54px;
+    padding: 8px 12px;
     border: 1px solid var(--line-strong);
-    border-radius: 9px;
+    border-radius: 12px;
     color: var(--cream);
-    background: rgba(255, 255, 255, .03);
+    background: transparent;
     font-size: 14px;
-    font-weight: 700;
+    font-weight: 600;
     letter-spacing: .02em;
     transition: background-color .2s ease, border-color .2s ease, color .2s ease;
 }
 
 .running-game .soundControls .gameControls .submitButton:hover,
 .running-game .soundControls .gameControls .skipButton:hover{
-    border-color: var(--gold-bright);
-    color: var(--gold-soft);
-    background: rgba(255, 195, 0, .16);
+    border-color: var(--accent-line);
+    color: var(--gold-bright);
+    background: var(--gold-soft);
 }
 
 .progress-bar{
     width: min(460px, 100%);
-    height: 10px;
-    border: 1px solid var(--line);
+    height: 6px;
+    border: none;
     border-radius: 999px;
-    background: rgba(255, 255, 255, .06);
+    background: rgba(236, 230, 216, .10);
     overflow: hidden;
 }
 
 .progression{
     height: 100%;
     border-radius: inherit;
-    background: linear-gradient(90deg, #f2b400, #ffe27a);
+    background: var(--gold);
 }
 
 .running-game .gamespace{
@@ -1617,18 +1674,19 @@ button.game-button3:hover,
     border: 1px solid var(--line-strong);
     border-radius: 12px;
     color: var(--cream);
-    background-color: rgba(0, 10, 22, .70);
+    background-color: rgba(7, 15, 25, .72);
     background-size: 18px 18px;
     background-position-x: 12px;
     font-size: 16px;
 }
 
 .running-game .search-bar::placeholder{
-    color: #8fa3ba;
+    color: var(--muted);
 }
 
 .running-game .search-bar:focus{
-    border-color: var(--gold-bright);
+    outline: none;
+    border-color: var(--accent-line);
     border-radius: 12px 12px 0 0;
 }
 
@@ -1642,34 +1700,34 @@ button.game-button3:hover,
     right: 0;
     width: 100%;
     max-height: min(320px, 42vh);
-    border: 1px solid var(--gold-bright);
+    border: 1px solid var(--accent-line);
     border-top: none;
     border-radius: 0 0 12px 12px;
-    background: #041b33;
-    box-shadow: 0 24px 50px rgba(0, 0, 0, .50);
+    background: var(--surface);
+    box-shadow: 0 24px 50px rgba(0, 0, 0, .48);
     overflow-y: auto;
     z-index: 30;
 }
 
 .dropdownmenu button{
     gap: 10px;
-    min-height: 48px;
-    padding: 9px 12px;
-    border-bottom: 1px solid rgba(255, 255, 255, .05);
+    min-height: 46px;
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--line);
     border-radius: 0;
 }
 
 .dropdownmenu button:hover{
     border: 0;
-    border-bottom: 1px solid rgba(255, 255, 255, .05);
-    background: rgba(255, 195, 0, .08);
+    border-bottom: 1px solid var(--line);
+    background: var(--gold-soft);
 }
 
 .dropdownmenu button:focus{
     border: 0;
-    border-bottom: 1px solid rgba(255, 255, 255, .05);
+    border-bottom: 1px solid var(--line);
     outline: none;
-    background: rgba(255, 195, 0, .12);
+    background: rgba(239, 201, 126, .10);
 }
 
 .dropdownmenu .words{
@@ -1683,7 +1741,7 @@ button.game-button3:hover,
 
 .dropdownmenu .words .artist{
     padding: 0;
-    color: #a9bdd4;
+    color: var(--muted);
     font-size: 11px;
     letter-spacing: .02em;
 }
@@ -1692,8 +1750,8 @@ button.game-button3:hover,
 
 .endspace-boxing{
     width: 100%;
-    min-height: calc(100dvh - 68px);
-    padding: clamp(96px, 12vh, 130px) 20px 60px;
+    min-height: calc(100dvh - var(--nav-h));
+    padding: clamp(28px, 6vh, 64px) 20px 48px;
     box-sizing: border-box;
     align-items: center;
     justify-content: center;
@@ -1704,64 +1762,66 @@ button.game-button3:hover,
     margin: 0;
     padding: clamp(22px, 3vw, 32px);
     box-sizing: border-box;
-    gap: 22px;
+    gap: 18px;
     border: 1px solid var(--line);
     border-radius: 18px;
-    background: linear-gradient(180deg, rgba(6, 34, 63, .78), rgba(3, 22, 42, .78));
+    background: var(--surface);
     box-shadow: var(--shadow);
     overflow: visible;
 }
 
 .endSpace .title{
-    color: var(--gold-bright);
-    background: linear-gradient(180deg, #fff2c2 0%, #ffd75e 45%, #f0ac00 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    font-size: clamp(32px, 4.5vw, 52px);
+    color: var(--cream);
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
+    font-size: clamp(28px, 3.4vw, 40px);
+    font-weight: 400;
     line-height: 1;
+    letter-spacing: -.01em;
     text-align: center;
 }
 
 .endgame-songtitles{
     width: 100%;
     align-items: stretch;
-    gap: 10px;
+    gap: 8px;
 }
 
 .endgame-songtitles .song{
     align-items: center;
-    gap: 14px;
-    padding: 8px 10px;
-    border: 1px solid rgba(255, 255, 255, .06);
-    border-radius: 10px;
-    background: rgba(255, 255, 255, .02);
+    gap: 12px;
+    padding: 7px 10px;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    background: rgba(236, 230, 216, .02);
 }
 
 .endgame-songtitles .songname{
     color: var(--cream);
-    font-size: clamp(16px, 2vw, 20px);
+    font-size: clamp(15px, 1.8vw, 18px);
     line-height: 1.25;
 }
 
 .endgame-songtitles .songartist{
-    color: #bfae86;
-    font-size: clamp(12px, 1.4vw, 14px);
+    color: var(--muted);
+    font-size: clamp(12px, 1.3vw, 13px);
     line-height: 1.3;
 }
 
 .endgame-songtitles .songimage{
-    width: 54px;
-    height: 54px;
-    border-radius: 10px;
+    width: 48px;
+    height: 48px;
+    border-radius: 9px;
     flex-shrink: 0;
 }
 
 .endgame-controls{
     width: 100%;
     flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 4px;
+    gap: 8px;
+    margin-top: 2px;
 }
 
 .endgame-controls button{
@@ -1770,15 +1830,16 @@ button.game-button3:hover,
     border: 1px solid var(--line-strong);
     border-radius: 10px;
     color: var(--cream);
-    background: rgba(255, 255, 255, .03);
-    font-size: 16px;
-    font-weight: 700;
+    background: transparent;
+    font-size: 15px;
+    font-weight: 600;
+    transition: border-color .2s ease, background-color .2s ease, color .2s ease;
 }
 
 .endgame-controls button:hover{
-    border-color: var(--gold-bright);
-    color: var(--gold-soft);
-    background: rgba(255, 195, 0, .16);
+    border-color: var(--accent-line);
+    color: var(--gold-bright);
+    background: var(--gold-soft);
 }
 
 .endgame-controls .restart{
@@ -1791,21 +1852,22 @@ button.game-button3:hover,
     width: 100%;
     max-width: 1100px;
     margin: 0 auto;
-    padding: clamp(36px, 6vw, 64px) clamp(16px, 4vw, 32px) 80px;
+    padding: clamp(48px, 7vw, 76px) clamp(16px, 4vw, 32px) 80px;
     box-sizing: border-box;
 }
 
 .song-information h2{
     margin: 0 0 8px;
-    color: var(--gold-bright);
-    background: linear-gradient(180deg, #fff2c2 0%, #ffd75e 45%, #f0ac00 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    font-size: clamp(40px, 6vw, 68px);
+    color: var(--cream);
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
+    font-size: clamp(38px, 5vw, 58px);
     line-height: 1;
+    letter-spacing: -.015em;
     text-align: center;
-    filter: drop-shadow(0 10px 26px rgba(255, 195, 0, .14));
+    filter: none;
 }
 
 .song-information ul{
@@ -1814,7 +1876,7 @@ button.game-button3:hover,
     width: 100%;
     margin: 28px 0 0;
     padding: 0;
-    gap: 12px;
+    gap: 10px;
 }
 
 .song-information ul li{
@@ -1824,12 +1886,12 @@ button.game-button3:hover,
     gap: 12px;
     justify-self: stretch;
     min-width: 0;
-    padding: 10px 12px;
+    padding: 9px 12px;
     border: 1px solid var(--line);
     border-radius: 12px;
     color: var(--cream);
-    background: linear-gradient(180deg, rgba(255, 255, 255, .035), rgba(255, 255, 255, .012));
-    font-size: clamp(13px, 1.15vw, 16px);
+    background: rgba(236, 230, 216, .02);
+    font-size: clamp(13px, 1.1vw, 15px);
     font-weight: 400;
     line-height: 1.35;
     text-align: left;
@@ -1837,21 +1899,21 @@ button.game-button3:hover,
     opacity: 1;
     transform: none;
     animation: none;
-    transition: border-color .25s ease, background-color .25s ease, transform .25s ease, box-shadow .25s ease;
+    transition: border-color .22s ease, background-color .22s ease, transform .22s ease;
 }
 
 .song-information ul li:hover{
-    border-color: rgba(255, 195, 0, .38);
-    background: linear-gradient(180deg, rgba(255, 195, 0, .07), rgba(255, 255, 255, .02));
+    border-color: var(--accent-line);
+    background: var(--gold-soft);
     transform: translateY(-1px);
-    box-shadow: 0 8px 22px rgba(0, 0, 0, .20);
+    box-shadow: none;
 }
 
 .song-information ul li > div:first-child{
     width: 38px;
     height: 38px;
-    border: 1px solid rgba(255, 255, 255, .35);
-    border-radius: 10px;
+    border: 1px solid var(--line-strong);
+    border-radius: 9px;
     background-size: cover;
     flex-shrink: 0;
 }
@@ -1889,10 +1951,10 @@ button.game-button3:hover,
     max-width: 860px;
     height: auto;
     margin: 0 auto;
-    padding: clamp(32px, 5vw, 56px) clamp(16px, 4vw, 24px) 90px;
+    padding: clamp(40px, 6vw, 64px) clamp(16px, 4vw, 24px) 90px;
     box-sizing: border-box;
     align-items: stretch;
-    gap: 30px;
+    gap: 28px;
     pointer-events: auto;
 }
 
@@ -1902,14 +1964,14 @@ button.game-button3:hover,
 
 .info-box div h1{
     margin: 0 0 10px 2px;
-    color: var(--gold-bright);
-    font-size: clamp(22px, 3vw, 30px);
+    color: var(--cream);
+    font-size: clamp(20px, 2.6vw, 26px);
     line-height: 1.2;
 }
 
 .info-box div p{
     margin: 0;
-    color: #e9ddc0;
+    color: var(--cream-dim);
     font-size: clamp(15px, 1.6vw, 17px);
     line-height: 1.75;
 }
@@ -1920,15 +1982,15 @@ button.game-button3:hover,
     box-sizing: border-box;
     border: 1px solid var(--line);
     border-radius: 14px;
-    background: linear-gradient(180deg, rgba(6, 34, 63, .80), rgba(3, 22, 42, .80));
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .04), 0 10px 30px rgba(0, 0, 0, .18);
+    background: var(--surface);
+    box-shadow: none;
 }
 
 /* Shared focus + motion --------------------------------------------------- */
 
 a:focus-visible,
 button:focus-visible{
-    outline: 2px solid var(--gold-bright);
+    outline: 2px solid var(--gold);
     outline-offset: 3px;
 }
 
@@ -1956,9 +2018,12 @@ button:focus-visible{
 }
 
 @media (max-width: 720px){
+    :root{
+        --nav-h: 56px;
+    }
+
     nav{
-        min-height: 56px;
-        padding: 10px 16px;
+        padding: 9px 16px;
         gap: 12px;
     }
 
@@ -1968,12 +2033,12 @@ button:focus-visible{
 
     .logo,
     .logo img{
-        width: 34px;
-        height: 34px;
+        width: 30px;
+        height: 30px;
     }
 
     nav h2{
-        font-size: 19px;
+        font-size: 18px;
     }
 
     nav .buttons{
@@ -1984,13 +2049,13 @@ button:focus-visible{
 
     a.nav-button,
     a.nav-button-base{
-        padding: 11px 0;
+        padding: 10px 0;
     }
 
     a.nav-button::after,
     a.nav-button-base::after,
     button.nav-button-base::after{
-        bottom: 8px;
+        bottom: 7px;
     }
 
     .right-wing{
@@ -2009,26 +2074,17 @@ button:focus-visible{
     }
 
     .main-title-box{
-        margin-top: clamp(44px, 10vh, 90px);
-        padding: 0 18px;
-    }
-
-    .main-title .box{
-        width: 100%;
+        padding: 36px 18px 48px;
     }
 
     .main-title .box h2{
-        font-size: clamp(52px, 16vw, 84px);
+        margin-bottom: 12px;
+        font-size: clamp(42px, 13vw, 62px);
     }
 
     .main-title .box p{
-        max-width: 32ch;
-        margin-top: 12px;
-        font-size: clamp(16px, 4.2vw, 19px);
-    }
-
-    .main-title .box p::after{
-        margin-top: 20px;
+        max-width: 30ch;
+        font-size: clamp(15px, 4vw, 18px);
     }
 
     .game-buttons{
@@ -2036,18 +2092,19 @@ button:focus-visible{
     }
 
     .game-buttons button{
-        padding: 11px 16px 9px;
-        font-size: 13px;
-        letter-spacing: .07em;
+        padding: 11px 18px;
+        font-size: 12.5px;
+        letter-spacing: .08em;
     }
 
-    .main-title .game-info{
+    .main-title .game-info,
+    .main-title .box{
         width: 100%;
     }
 
     .game-info p{
         margin-top: 14px;
-        font-size: 14px;
+        font-size: 13px;
     }
 
     .game-space{
@@ -2055,60 +2112,54 @@ button:focus-visible{
     }
 
     .game-space .box{
-        width: 100%;
-        padding: 16px 0 8px;
+        padding: 0;
     }
 
     .game-space .box h2{
-        font-size: clamp(46px, 14vw, 72px);
-        line-height: 1;
+        font-size: clamp(36px, 10vw, 50px);
     }
 
     .game-space .box .small{
-        font-size: 15px;
-        line-height: 1.45;
+        font-size: 14px;
     }
 
     .game-space .box > p{
-        font-size: 16px;
-        line-height: 1.45;
-    }
-
-    .game-space .game-buttons{
-        margin-top: 14px;
+        font-size: 15px;
     }
 
     .running-game{
-        padding: 84px 16px 32px;
+        padding: calc(var(--nav-h) + 14px) 16px 24px;
         gap: 12px;
+        justify-content: center;
+        justify-content: safe center;
     }
 
     .difficultytitle{
-        font-size: clamp(32px, 9vw, 48px);
+        font-size: clamp(28px, 8vw, 36px);
     }
 
     .running-game .soundControls{
-        gap: 8px;
+        gap: 7px;
     }
 
     .running-game .soundControls .soundbutton,
     .running-game .soundControls .soundrepeat{
-        width: 72px;
-        min-height: 64px;
+        width: 50px;
+        min-height: 50px;
     }
 
     .icon{
-        width: 27px;
-        height: 27px;
+        width: 22px;
+        height: 22px;
+    }
+
+    .running-game .soundControls .gameControls{
+        gap: 7px;
     }
 
     .running-game .soundControls .gameControls button{
-        min-height: 42px;
-        font-size: 14px;
-    }
-
-    .progress-bar{
-        height: 9px;
+        min-height: 50px;
+        font-size: 13px;
     }
 
     .running-game .search-bar{
@@ -2117,31 +2168,31 @@ button:focus-visible{
     }
 
     .endspace-boxing{
-        min-height: calc(100dvh - 56px);
-        padding: 88px 16px 40px;
+        min-height: calc(100dvh - var(--nav-h));
+        padding: 24px 16px 36px;
     }
 
     .endSpace{
         padding: 20px 16px;
-        gap: 16px;
+        gap: 14px;
     }
 
     .endgame-songtitles .song{
         gap: 10px;
-        padding: 7px 8px;
+        padding: 6px 8px;
     }
 
     .endgame-songtitles .songimage{
-        width: 48px;
-        height: 48px;
+        width: 42px;
+        height: 42px;
     }
 
     .song-information{
-        padding: 36px 14px 64px;
+        padding: 44px 14px 64px;
     }
 
     .song-information h2{
-        font-size: clamp(38px, 11vw, 56px);
+        font-size: clamp(34px, 10vw, 46px);
     }
 
     .song-information ul{
@@ -2151,14 +2202,14 @@ button:focus-visible{
 
     .song-information ul li{
         gap: 9px;
-        padding: 9px 10px;
+        padding: 8px 10px;
         font-size: 14px;
     }
 
     .song-information ul li > div:first-child{
         width: 34px;
         height: 34px;
-        border-radius: 9px;
+        border-radius: 8px;
     }
 
     .song-information .redirects{
@@ -2176,8 +2227,8 @@ button:focus-visible{
     }
 
     .info-box{
-        padding: 32px 16px 64px;
-        gap: 24px;
+        padding: 40px 16px 64px;
+        gap: 22px;
     }
 
     .info-box div .text-box{
@@ -2192,7 +2243,7 @@ button:focus-visible{
 
 @media (max-width: 400px){
     nav{
-        padding: 10px 12px;
+        padding: 9px 12px;
         gap: 8px;
     }
 
@@ -2216,6 +2267,19 @@ button:focus-visible{
     a.github-logo{
         display: none;
     }
+
+    .game-buttons button{
+        padding: 10px 15px;
+    }
+
+    .gameProgress .box{
+        padding: 3px 7px;
+        font-size: 12.5px;
+    }
+
+    .running-game .gameProgress{
+        gap: 4px;
+    }
 }
 
 @media (max-width: 350px){
@@ -2225,5 +2289,9 @@ button:focus-visible{
 
     .left-wing{
         gap: 0;
+    }
+
+    .running-game .soundControls .gameControls button{
+        font-size: 12px;
     }
 }

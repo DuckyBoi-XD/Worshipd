@@ -421,7 +421,7 @@ function gamerun(difficulty, quantity){
         document.querySelector(".gameProgress .box.forth").classList.add("hidden")
         document.querySelector(".gameProgress .box.fifth").classList.add("hidden")
 
-        document.querySelector(`.running-game .soundControls .gameControls .skipButton`).style.backgroundColor = "#7d2222";
+        document.querySelector(`.running-game .soundControls .gameControls .skipButton`).style.backgroundColor = "#7a2b2b";
     }
     else if (quantity == 3){
         songGuessState = [...songGuessStatements[1]];
@@ -448,7 +448,7 @@ function gamerun(difficulty, quantity){
     if (songGuessState.length != 1){
         for (i = 1; i < songGuessState.length; i++){
             document.querySelector(`.gameProgress .box.${boxes[i]}`).style.backgroundColor = "transparent"}}
-    document.querySelector(`.gameProgress .box.${boxes[0]}`).style.backgroundColor = "#295381"
+    document.querySelector(`.gameProgress .box.${boxes[0]}`).style.backgroundColor = "#4a3a1e"
 
     strikes = 0
     gamesProgression = 1
@@ -715,28 +715,28 @@ function skipSong(){
                 for (i = 0; i < songGuessState.length; i++){
                     if (songGuessState[i] != 2){
                         if (songGuessState[i] == 4){
-                            document.querySelector(`.gameProgress .box.${boxes[i]}`).style.backgroundColor = "#ba0c0c"
+                            document.querySelector(`.gameProgress .box.${boxes[i]}`).style.backgroundColor = "#8f2f2f"
                         }
                         else{
-                            document.querySelector(`.gameProgress .box.${boxes[i]}`).style.backgroundColor = "#816429"
+                            document.querySelector(`.gameProgress .box.${boxes[i]}`).style.backgroundColor = "#6b5426"
                         }
                     }
                 }
-                document.querySelector(`.gameProgress .box.${boxes[tempVar]}`).style.backgroundColor = "#295381"
+                document.querySelector(`.gameProgress .box.${boxes[tempVar]}`).style.backgroundColor = "#4a3a1e"
                 songGuessState[tempVar] = 1
                 }
 
             else{
                 if (songGuessState[tempVar-1] != 2){
                     if (songGuessState[tempVar-1] == 4){
-                        document.querySelector(`.gameProgress .box.${boxes[tempVar-1]}`).style.backgroundColor = "#ba0c0c"
+                        document.querySelector(`.gameProgress .box.${boxes[tempVar-1]}`).style.backgroundColor = "#8f2f2f"
                     }
                     else{
-                        document.querySelector(`.gameProgress .box.${boxes[tempVar-1]}`).style.backgroundColor = "#816429"
+                        document.querySelector(`.gameProgress .box.${boxes[tempVar-1]}`).style.backgroundColor = "#6b5426"
                     }
                 }
 
-                document.querySelector(`.gameProgress .box.${boxes[tempVar]}`).style.backgroundColor = "#295381"
+                document.querySelector(`.gameProgress .box.${boxes[tempVar]}`).style.backgroundColor = "#4a3a1e"
                 songGuessState[tempVar] = 1
             }
             elem = document.querySelector(".progression");
@@ -833,7 +833,7 @@ function submitSong(){
                     clearInterval(progressBar)
                     audio.pause()
 
-                    document.querySelector(`.gameProgress .box.${boxes[tempVar]}`).style.backgroundColor = "#295381"
+                    document.querySelector(`.gameProgress .box.${boxes[tempVar]}`).style.backgroundColor = "#4a3a1e"
                     elem = document.querySelector(".progression");
                     elem.style.transition = "width 0.1s linear";
 
@@ -873,7 +873,7 @@ function submitSong(){
         }
     }
     else if (input.value.toLowerCase() != songNameGameList[gamesProgression-1].toLowerCase()){
-        document.querySelector(`.gameStrike .strike.${boxes[strikes]}`).style.backgroundColor = "#ba0c0c"
+        document.querySelector(`.gameStrike .strike.${boxes[strikes]}`).style.backgroundColor = "#8f2f2f"
         songGuessState[gamesProgression-1] = 4
         strikes++
         if (strikes == 3){

@@ -1374,7 +1374,7 @@ a.github-logo:hover{
     justify-content: center;
     align-items: center;
     margin: 0;
-    padding: clamp(40px, 7vh, 84px) 20px clamp(52px, 9vh, 104px);
+    padding: clamp(40px, 7vh, 84px) 20px calc(clamp(52px, 9vh, 104px) + var(--nav-h));
     box-sizing: border-box;
 }
 
@@ -1467,7 +1467,7 @@ button.game-button3:hover,
 
 .game-space{
     inset: 0;
-    padding: 0 20px;
+    padding: 0 20px var(--nav-h);
     box-sizing: border-box;
 }
 
@@ -1527,7 +1527,7 @@ button.game-button3:hover,
     height: 100vh;
     height: 100dvh;
     margin: 0;
-    padding: calc(var(--nav-h) + clamp(16px, 4vh, 40px)) 20px clamp(24px, 5vh, 48px);
+    padding: calc(var(--nav-h) + clamp(16px, 4vh, 40px)) 20px;
 
     align-items: center;
     justify-content: center;
@@ -1751,7 +1751,7 @@ button.game-button3:hover,
 .endspace-boxing{
     width: 100%;
     min-height: calc(100dvh - var(--nav-h));
-    padding: clamp(28px, 6vh, 64px) 20px 48px;
+    padding: clamp(28px, 6vh, 64px) 20px calc(48px + var(--nav-h));
     box-sizing: border-box;
     align-items: center;
     justify-content: center;
@@ -2074,7 +2074,7 @@ button:focus-visible{
     }
 
     .main-title-box{
-        padding: 36px 18px 48px;
+        padding: 36px 18px calc(48px + var(--nav-h));
     }
 
     .main-title .box h2{
@@ -2108,7 +2108,7 @@ button:focus-visible{
     }
 
     .game-space{
-        padding: 0 16px;
+        padding: 0 16px var(--nav-h);
     }
 
     .game-space .box{
@@ -2128,7 +2128,7 @@ button:focus-visible{
     }
 
     .running-game{
-        padding: calc(var(--nav-h) + 14px) 16px 24px;
+        padding: calc(var(--nav-h) + 14px) 16px;
         gap: 12px;
         justify-content: center;
         justify-content: safe center;
@@ -2169,7 +2169,7 @@ button:focus-visible{
 
     .endspace-boxing{
         min-height: calc(100dvh - var(--nav-h));
-        padding: 24px 16px 36px;
+        padding: 24px 16px calc(36px + var(--nav-h));
     }
 
     .endSpace{
